@@ -1,0 +1,54 @@
+{
+  "model_name": "extra_trees",
+  "cv_accuracy": 1.0,
+  "holdout_accuracy": 1.0,
+  "best_params": {
+    "classifier__max_depth": null,
+    "classifier__min_samples_leaf": 1,
+    "classifier__n_estimators": 300
+  },
+  "labels": [
+    "bad",
+    "good"
+  ],
+  "sample_count": 283,
+  "feature_count": 108,
+  "classification_report": {
+    "bad": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 35.0
+    },
+    "good": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 22.0
+    },
+    "accuracy": 1.0,
+    "macro avg": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 57.0
+    },
+    "weighted avg": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 57.0
+    }
+  },
+  "confusion_matrix": [
+    [
+      35,
+      0
+    ],
+    [
+      0,
+      22
+    ]
+  ],
+  "trained_at": "2026-05-08T17:41:05"
+}

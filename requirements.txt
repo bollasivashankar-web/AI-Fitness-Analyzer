@@ -1,0 +1,12 @@
+opencv-python==4.11.0.86
+opencv-contrib-python==4.11.0.86
+mediapipe==0.10.9
+numpy==1.23.5
+pandas
+scikit-learn
+streamlit
+streamlit-webrtc
+av
+protobuf==3.20.3
+matplotlib
+joblib
